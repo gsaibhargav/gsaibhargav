@@ -10,6 +10,9 @@
 </div>
 
 ### Certifications
-- **HashiCorp Certified: Terraform Associate** - Hashicorp
+- **HashiCorp Certified: Terraform Associate** - HashiCorp
 - **AWS Certified AI Practitioner** - Amazon Web Services (AWS)
 - **Microsoft Certified Azure Fundamentals** - Microsoft
+
+### Featured Projects
+- 
