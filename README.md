@@ -8,3 +8,7 @@
 [LinkedIn](https://www.linkedin.com/in/sai-bhargav-gummadi/)
 
 </div>
+
+### Certifications
+- **HashiCorp Certified: Terraform Associate** - Hashicorp
+- **AWS Certified AI Practitioner** - Amazon Web Services (AWS)
