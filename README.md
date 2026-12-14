@@ -12,3 +12,4 @@
 ### Certifications
 - **HashiCorp Certified: Terraform Associate** - Hashicorp
 - **AWS Certified AI Practitioner** - Amazon Web Services (AWS)
+- **Microsoft Certified Azure Fundamentals** - Microsoft
